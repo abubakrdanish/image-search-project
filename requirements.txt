@@ -1,0 +1,37 @@
+fastapi
+uvicorn[standard]
+starlette
+pydantic
+python-dotenv
+python-multipart==0.0.20
+itsdangerous==2.2.0
+
+# Image processing
+Pillow
+numpy
+easyocr
+
+# Computer vision / ML
+torch
+transformers
+clip
+clip_anytorch
+open-clip-torch==2.24.0
+faiss_cpu
+
+# Google Gemini (vision labels)
+google-generativeai==0.8.5
+
+# Color detection
+webcolors
+
+# Database
+pyodbc
+pymssql
+
+# Security / caching
+redis
+
+# Utils
+Requests
+httpx
